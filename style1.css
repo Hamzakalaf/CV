@@ -1,0 +1,162 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    font-family: poppins , sans-serif;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+body{
+    background-color: black;
+}
+#header h1{
+    font-family:'Orbitron',sans-serif;
+    color: gold;
+    width: fit-content;
+    margin: auto;
+    font-size: 50px;
+    padding-top: 43vh;
+    padding-bottom: 43vh;
+}
+#content{
+    width: 95%;
+    
+}
+footer{
+    width: 100%;
+    height: 10vh;
+    background-color: gold;
+    color: black;
+}
+footer section ul ,p{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+footer section ul{
+    padding: 10px;
+    list-style: none;
+}
+footer section ul li a{
+    border-radius: 10px;
+    transition: 0.5s;
+    padding: 8px;
+    color: black;
+    text-decoration: none;
+}
+footer section ul li a:hover{
+    background-color: black;
+    color: gold;
+}
+.nav menu ul{
+    list-style: none;
+    padding: 10px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.nav menu ul li a{
+    padding: 10px;
+    border-radius: 10px;
+    transition: 0.5s;
+    color: gold;
+    text-decoration: none;
+    font-size: large;
+}
+.nav menu ul li a:hover{
+    color: black;
+    background-color: gold;
+}
+a{
+    font-size: large;
+}
+.typing{
+    width: fit-content;
+    margin: auto;
+    height: 20px;
+    color: gold;
+    font-size: x-large;
+    font-weight: 700;
+
+}
+#particles-js{
+    position:fixed;
+    width:100%;
+    height:100%;
+    z-index:-1;
+}
+.section{
+    padding:100px 10%;
+}
+
+section h2{
+    font-family:'Orbitron',sans-serif;
+    color:#ffd900;
+    margin-bottom:40px;
+    text-align:center;
+    font-size:32px;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+    width: 100%;
+    margin: auto;
+}
+.cards p{
+    color: white;
+}
+
+.card{
+    background:rgba(20,20,20,0.8);
+    padding:30px;
+    border-radius:20px;
+    border:1px solid #222;
+    transition:0.4s;
+    opacity:0;
+    transform:translateY(50px);
+    color: white;
+}
+
+.card.show{
+    opacity:1;
+    transform:translateY(0);
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 25px rgba(255,217,0,0.5);
+}
+
+.card h3{
+    color:#ffd900;
+    margin-bottom:15px;
+}
+.card{
+    color: white;
+}
+.skill{
+    margin-bottom:15px;
+    color: white;
+}
+
+.bar{
+    background:#222;
+    height:8px;
+    border-radius:10px;
+    overflow:hidden;
+}
+
+.bar div{
+    height:100%;
+    background:#ffd900;
+    box-shadow:0 0 10px #ffd900;
+}
+
+#projects h2{
+    width: fit-content;
+    margin: auto;
+}
+#projects1{
+    padding: 100px;
+}
