@@ -1,272 +1,97 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Hamza Khalaf | Elite Portfolio</title>
-
-<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
-
-<style>
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
-    scroll-behavior:smooth;
-}
-
-body{
-    font-family:'Poppins',sans-serif;
-    background:#000;
-    color:white;
-    overflow-x:hidden;
-}
-
-/* PARTICLE BACKGROUND */
-#particles-js{
-    position:fixed;
-    width:100%;
-    height:100%;
-    z-index:-1;
-}
-
-/* HERO */
-header{
-    height:100vh;
-    display:flex;
-    flex-direction:column;
-    justify-content:center;
-    align-items:center;
-    text-align:center;
-}
-
-h1{
-    font-family:'Orbitron',sans-serif;
-    font-size:60px;
-    color:#ffd900;
-    text-shadow:0 0 25px #ffd900;
-}
-
-.typing{
-    margin-top:20px;
-    font-size:22px;
-    color:#ccc;
-    height:30px;
-}
-
-.btn{
-    margin-top:35px;
-    padding:14px 35px;
-    border:2px solid #ffd900;
-    color:#ffd900;
-    text-decoration:none;
-    border-radius:30px;
-    transition:0.3s;
-    font-weight:600;
-}
-
-.btn:hover{
-    background:#ffd900;
-    color:black;
-    box-shadow:0 0 20px #ffd900;
-}
-
-/* SECTIONS */
-section{
-    padding:100px 10%;
-}
-
-section h2{
-    font-family:'Orbitron',sans-serif;
-    color:#ffd900;
-    margin-bottom:40px;
-    text-align:center;
-    font-size:32px;
-}
-
-.cards{
-    display:grid;
-    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
-    gap:30px;
-}
-
-.card{
-    background:rgba(20,20,20,0.8);
-    padding:30px;
-    border-radius:20px;
-    border:1px solid #222;
-    transition:0.4s;
-    opacity:0;
-    transform:translateY(50px);
-}
-
-.card.show{
-    opacity:1;
-    transform:translateY(0);
-}
-
-.card:hover{
-    transform:translateY(-10px);
-    box-shadow:0 0 25px rgba(255,217,0,0.5);
-}
-
-.card h3{
-    color:#ffd900;
-    margin-bottom:15px;
-}
-
-/* SKILLS */
-.skill{
-    margin-bottom:15px;
-}
-
-.bar{
-    background:#222;
-    height:8px;
-    border-radius:10px;
-    overflow:hidden;
-}
-
-.bar div{
-    height:100%;
-    background:#ffd900;
-    box-shadow:0 0 10px #ffd900;
-}
-
-/* FOOTER */
-footer{
-    text-align:center;
-    padding:40px;
-    border-top:1px solid #222;
-    color:#888;
-}
-
-</style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="src/style1.css">
+    <title>Hamza Kalaf CV</title>
 </head>
-
 <body>
-
-<div id="particles-js"></div>
-
-<header>
-    <h1>Hamza Khalaf</h1>
-    <div class="typing" id="typing"></div>
-    <a href="#projects" class="btn">View My Work</a>
-</header>
-
-<section>
-    <h2>About Me</h2>
-    <div class="cards">
-        <div class="card">
-            Information Engineering graduate passionate about AI, secure backend development, and scalable systems architecture.
-        </div>
-    </div>
-</section>
-
-<section>
-    <h2>Technical Skills</h2>
-    <div class="cards">
-        <div class="card">
-            <div class="skill">C++
-                <div class="bar"><div style="width:90%"></div></div>
+    <div id="particles-js"></div>
+    <header id="header">
+        <h1>Hamza Kalaf</h1>
+        <div class="typing" id="typing"></div>
+        <br>
+        <hr>
+    </header>
+    
+        <div id="content">
+            <div class="nav">
+                <menu>
+                    <ul>
+                        <li><a href="#about">About Me</a></li>
+                        <li><a href="#skills">Skills</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="#content">Contact</a></li>
+                    </ul>
+                </menu>
             </div>
-            <div class="skill">PHP
-                <div class="bar"><div style="width:85%"></div></div>
-            </div>
-            <div class="skill">JavaScript
-                <div class="bar"><div style="width:80%"></div></div>
-            </div>
-            <div class="skill">AI / ML
-                <div class="bar"><div style="width:75%"></div></div>
-            </div>
+            <br>
+            <br>
+
+            <section class="section" id="about">
+                <h2>About Me</h2>
+                <div class="card">
+                    <div class="cards">
+                        <p>I am a Software expert and have expertienec with applicayions and websites . </p>
+                    </div>
+                </div>
+            </section>
+            <br>
+            <br>
+            <section class="section" id="skills">
+                <h2>Technical Skills</h2>
+                <div class="cards">
+                    <div class="card">
+                        <div class="skill">Electron JS
+                            <div class="bar"><div style="width:85%"></div></div>
+                        </div>
+                        <div class="skill">Laravel 
+                            <div class="bar"><div style="width:70%"></div></div>
+                        </div>
+                        <div class="skill">React JS
+                            <div class="bar"><div style="width:80%"></div></div>
+                        </div>
+                        <div class="skill">Expo
+                            <div class="bar"><div style="width:75%"></div></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <br>
+            <br>
+            <section id="projects" >
+                <h2>Projects</h2>
+                <div id="projects1">
+                <div class="cards">
+                    <div class="card">
+                        <h3>Ecoza Web Site</h3>
+                        An online marketplace to organize buying and selling transactions between merchants within the city. 
+                    </div>
+                    <div class="card">
+                        <h3>Al Wles Gym</h3>
+                        A application for Organizing club membership management . 
+                    </div>
+                </div>
+                </div>
+            </section>
         </div>
-    </div>
-</section>
+    <footer>
+        <hr>
+        <section id="content">
+            <ul>
+                <li><a href="https://wa.me/+963967179784">WhatsApp</a></li>
+                <li><a href="tel:+963967179784">PhoneNumber</a></li>
+                <li><a href="mailto:hamzakalaf2004@gmail.com">Email</a></li>
+            </ul>
+        </section>
+        <p>Location : Syria // Homs // Al Hola</p>
+    </footer>
+    
 
-<section id="projects">
-    <h2>Projects</h2>
-    <div class="cards">
-        <div class="card">
-            <h3>AI Web Platform</h3>
-            Secure PHP backend with Admin Dashboard and scalable architecture.
-        </div>
-        <div class="card">
-            <h3>Card Game System</h3>
-            Full implementation of Trix & Tarneeb logic.
-        </div>
-        <div class="card">
-            <h3>Trading Automation Tool</h3>
-            Custom trading logic integrated with MetaTrader 5.
-        </div>
-    </div>
-</section>
-
-<section>
-    <h2>Contact</h2>
-    <div class="cards">
-        <div class="card">
-            📞 0967179784 <br><br>
-            📧 hamzakalaf2004@gmail.com <br><br>
-            📍 Türkiye
-        </div>
-    </div>
-</section>
-
-<footer>
-    © 2026 Hamza Khalaf | Built with Precision
-</footer>
-
-<!-- Typing Effect -->
-<script>
-const text = ["Software Engineer", "AI Developer", "Full-Stack Specialist"];
-let count = 0;
-let index = 0;
-let currentText = "";
-let letter = "";
-
-(function type(){
-    if(count === text.length){
-        count = 0;
-    }
-    currentText = text[count];
-    letter = currentText.slice(0, ++index);
-    document.getElementById("typing").textContent = letter;
-    if(letter.length === currentText.length){
-        count++;
-        index = 0;
-        setTimeout(type,1000);
-    } else {
-        setTimeout(type,100);
-    }
-})();
-
-/* Scroll Animation */
-const cards = document.querySelectorAll(".card");
-window.addEventListener("scroll",()=>{
-    cards.forEach(card=>{
-        const cardTop = card.getBoundingClientRect().top;
-        if(cardTop < window.innerHeight - 100){
-            card.classList.add("show");
-        }
-    });
-});
-</script>
-
-<!-- Particles -->
-<script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
-<script>
-particlesJS("particles-js", {
-  particles: {
-    number: { value: 60 },
-    color: { value: "#ffd900" },
-    shape: { type: "circle" },
-    opacity: { value: 0.5 },
-    size: { value: 3 },
-    line_linked: { enable: true, distance: 150, color: "#ffd900", opacity: 0.4 },
-    move: { enable: true, speed: 2 }
-  }
-});
-</script>
-
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="src/scrip.js"></script>
+    
 </body>
 </html>
